@@ -1,1 +1,1 @@
-![Tutorial](file:///D:/Pictures/diego-lorenzini-98b5cf2fce8e27700c4e220c78ded5d0.jpg)
+![Tutorial](https://acordesweb.com/img/diego-lorenzini-98b5cf2fce8e27700c4e220c78ded5d0.jpg)
